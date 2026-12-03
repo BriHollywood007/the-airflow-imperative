@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Answer, Ask, Crumb, Qa, Related, SourceLink, Sources } from "@/components/article";
 import { articleJsonLd, pageMetadata } from "@/lib/seo";
 
@@ -76,9 +77,9 @@ export default function IndustrialAirflowPage() {
       </Sources>
       <div className="flex flex-col gap-3 sm:flex-row">
         <Ask label="Assess your facility" />
-        <a href="/hvls-fans/compare/" className="inline-block border border-navy px-5 py-3 text-center text-sm text-navy">
+        <Link href="/hvls-fans/compare/" className="inline-block border border-navy px-5 py-3 text-center text-sm text-navy">
           Compare industrial fans
-        </a>
+        </Link>
       </div>
       <Related
         links={[

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Answer, Ask, Crumb, Qa, Related, SourceLink, Sources } from "@/components/article";
 import { pageMetadata } from "@/lib/seo";
 
@@ -54,9 +55,9 @@ export default function IpPage() {
         <SourceLink href="https://new.abb.com/">ABB drive enclosure and condensation guidance</SourceLink>
       </Sources>
       <div className="flex flex-col gap-3 sm:flex-row">
-        <a href="/hvls-fans/compare/" className="bg-navy px-5 py-3 text-center text-sm text-white">
+        <Link href="/hvls-fans/compare/" className="bg-navy px-5 py-3 text-center text-sm text-white">
           Compare component coverage
-        </a>
+        </Link>
         <Ask />
       </div>
       <Related links={[{ href: "/hvls-fans/", label: "What is an HVLS fan" }]} />

@@ -10,19 +10,21 @@ export const metadata = pageMetadata({
   path: "/winter-destratification/",
 });
 
+const assetBase = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
 const diagrams = [
   {
-    src: "/diagrams/home-ceiling-fan-reverse.png",
+    src: `${assetBase}/diagrams/home-ceiling-fan-reverse.png`,
     alt: "A home ceiling fan in reverse. Air moves up at the fan, across the ceiling, down the nearby walls, and back across the occupied zone.",
     caption: "Nearby walls guide warmer air down toward the occupied zone.",
   },
   {
-    src: "/diagrams/warehouse-fan-forward.png",
+    src: `${assetBase}/diagrams/warehouse-fan-forward.png`,
     alt: "A warehouse fan in slow forward mode. The fan directs warmer air down and spreads it across the occupied zone.",
     caption: "The fan directs warmer air down and spreads it across the occupied zone.",
   },
   {
-    src: "/diagrams/warehouse-fan-reverse.png",
+    src: `${assetBase}/diagrams/warehouse-fan-reverse.png`,
     alt: "A warehouse fan in reverse. Warm air travels along the ceiling and down the far walls, while a cooler return flow moves across the floor. In open warehouses, high ceilings and wide bays can keep warm air from reaching the floor as it mixes and cools.",
     caption: "In open warehouses, high ceilings and wide bays can keep warm air from reaching the floor as it mixes and cools.",
   },

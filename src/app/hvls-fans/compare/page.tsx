@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Ask, Crumb, SourceLink, Sources } from "@/components/article";
 import { comparisonDate, fans } from "@/content/fans";
 import { pageMetadata } from "@/lib/seo";
@@ -23,9 +24,9 @@ export default function ComparePage() {
           <a href="#selection" className="bg-navy px-5 py-3 text-center text-sm text-white">
             Review the selection checklist
           </a>
-          <a href="/contact/" className="border border-navy px-5 py-3 text-center text-sm text-navy">
+          <Link href="/contact/" className="border border-navy px-5 py-3 text-center text-sm text-navy">
             Ask an airflow question
-          </a>
+          </Link>
         </div>
       </div>
 
