@@ -65,6 +65,15 @@ export default function HomePage() {
           </Link>
         ))}
         </div>
+        <div className="mt-6 border border-line bg-white p-6">
+          <h2 className="font-serif text-2xl text-navy">Heat and cold can cost productive time</h2>
+          <p className="mt-3 max-w-3xl leading-7 text-ink-soft">
+            One field study of 603 shifts found more time lost to unplanned non-work activity on both sides of its lowest-loss point, about 64°F. In a separate manufacturing study, uncooled garment lines near Delhi recorded about 12–14% lower daily efficiency on days when outdoor highs reached about 91°F or higher. See what the studies measured and how to check for similar losses in your facility.
+          </p>
+          <Link href="/productivity-retention/#temperature" className="mt-4 inline-block text-sm text-copper underline underline-offset-4">
+            See how temperature affects productivity
+          </Link>
+        </div>
       </section>
 
       <section className="border-y border-line bg-white">
