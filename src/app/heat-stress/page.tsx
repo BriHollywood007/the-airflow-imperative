@@ -2,9 +2,9 @@ import { Answer, Ask, Crumb, Qa, Related, SourceLink, Sources } from "@/componen
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Warehouse Heat Stress and Worker Safety",
+  title: "How to Cool Warehouse Employees and Manage Heat Exposure",
   description:
-    "What occupational heat research measured, and when air movement may support cooling without replacing a heat-safety program.",
+    "Measure docks, packing lines, and fixed stations, then compare broad HVLS airflow with targeted fans without dropping the heat-safety plan.",
   path: "/heat-stress/",
 });
 
@@ -13,9 +13,9 @@ export default function HeatStressPage() {
     <article className="mx-auto max-w-3xl space-y-10 px-5 py-12 md:px-8">
       <Crumb current="Heat stress" />
       <header>
-        <h1 className="font-serif text-4xl text-navy md:text-5xl">Warehouse heat stress and worker safety</h1>
+        <h1 className="font-serif text-4xl text-navy md:text-5xl">How to cool warehouse employees and manage heat exposure</h1>
         <Answer>
-          Heat affects health, work capacity, and injury risk. The studies below describe workers in hot conditions. Neither one measures the injury reduction from installing an industrial fan.
+          Measure conditions at docks, packing lines, and fixed automation stations. Where conditions support fan use, compare broad airflow from industrial HVLS fans with targeted air movement at individual stations. A recirculating fan generally leaves room air temperature unchanged. Use the site’s heat assessment to choose appropriate controls and provide water, breaks, and cool recovery areas.
         </Answer>
       </header>
       <section id="evidence">
@@ -45,11 +45,21 @@ export default function HeatStressPage() {
           <li>Heat incidents and worker feedback by shift.</li>
         </ul>
       </section>
+      <Qa q="How do I cool warehouse employees without air conditioning?">
+        <p>
+          Where conditions support fan use, compare broad airflow from industrial HVLS fans with targeted air movement at the stations where people work. A recirculating fan generally leaves the room’s air temperature unchanged, so keep water, breaks, and a cool recovery area in the heat plan.
+        </p>
+      </Qa>
+      <Qa q="What is the best way to cool a packing station or loading dock?">
+        <p>
+          Measure the station first, then match the airflow to where people stand. A packing line or dock may need targeted air movement even when an HVLS fan covers the open floor. Confirm the conditions support fan use, and keep the site’s heat controls in place.
+        </p>
+      </Qa>
       <Sources>
         <SourceLink href="https://pubmed.ncbi.nlm.nih.gov/30526938/">Flouris et al., Lancet Planetary Health</SourceLink>
         <SourceLink href="https://www.iza.org/">Park, Pankratz and Behrer, IZA</SourceLink>
         <SourceLink href="https://www.osha.gov/emergency-preparedness/guides/heat-stress">OSHA heat stress guide</SourceLink>
-        <SourceLink href="https://www.cdc.gov/niosh/">NIOSH workplace recommendations</SourceLink>
+        <SourceLink href="https://www.cdc.gov/niosh/heat-stress/recommendations/index.html">NIOSH heat recommendations</SourceLink>
       </Sources>
       <Ask label="Discuss your facility" />
       <Related

@@ -1,20 +1,35 @@
 import Link from "next/link";
-import { BrandName } from "@/components/brand-name";
 import { fans } from "@/content/fans";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Industrial Airflow and HVLS Fan Research",
+  title: "Warehouse Airflow and HVLS Fan ROI | The Airflow Imperative™",
   description:
-    "A practical guide to airflow in warehouses, manufacturing plants and distribution centers. Compare people, energy, inventory, and equipment using measured evidence.",
+    "Measure how warehouse airflow affects throughput, inventory loss, labor costs, and energy use. Build the business case for industrial HVLS fans.",
   path: "/",
 });
 
 const cards = [
-  { title: "Manage heat exposure", href: "/heat-stress/", body: "See what heat-strain research measured, and where a fan does not replace a heat plan." },
-  { title: "Improve working conditions", href: "/productivity-retention/", body: "Separate productivity and attendance evidence from claims about retention after a fan installation." },
-  { title: "Reduce heating and cooling waste", href: "/energy/", body: "Estimate net energy only after you subtract fan electricity and match the building type." },
-  { title: "Protect inventory", href: "/inventory-moisture/", body: "Air movement can change moisture patterns. Condensation still depends on dew point and surface temperature." },
+  {
+    title: "Throughput and revenue",
+    href: "/productivity-retention/",
+    body: "If heat slows the process that sets the pace, fewer orders may ship on time. When demand is waiting, recovering output can protect revenue. When the same orders ship later, look for overtime or expediting costs.",
+  },
+  {
+    title: "Inventory and cost of goods",
+    href: "/inventory-moisture/",
+    body: "Condensation can damage cartons, labels, and products. Temperature and humidity excursions can spoil sensitive inventory. Track write-offs and repack costs and confirm where Finance records the losses.",
+  },
+  {
+    title: "Employee retention and labor cost",
+    href: "/productivity-retention/",
+    body: "Hot workstations can contribute to discomfort. Track whether conditions show up in employee feedback, absences, and exit interviews. If turnover improves, measure the recruiting, onboarding, training, and coverage costs actually avoided.",
+  },
+  {
+    title: "Energy and operating expense",
+    href: "/energy/",
+    body: "Mix warm air down in a heated high-bay building or test a higher cooling setpoint in a suitable air-conditioned space. Subtract added fan electricity from HVAC savings.",
+  },
 ];
 
 export default function HomePage() {
@@ -22,30 +37,34 @@ export default function HomePage() {
     <>
       <section className="bg-navy text-white">
         <div className="mx-auto max-w-6xl px-5 py-12 md:px-8 md:py-16">
-          <h1 className="max-w-3xl font-serif text-4xl leading-tight md:text-6xl">
-            <BrandName />
-          </h1>
+          <h1 className="max-w-3xl font-serif text-4xl leading-tight md:text-6xl">How warehouse airflow affects your P&L</h1>
           <p className="mt-5 max-w-2xl text-lg leading-8 text-white/90">
-            A practical guide to airflow in warehouses, manufacturing plants and distribution centers. Understand how moving air affects people, energy and inventory. Then compare the options using measured evidence.
+            When warehouse and factory teams slow down in the heat or cold, fewer orders or finished units move out the door. Condensation can damage inventory and packaging. Turnover adds recruiting, training, and coverage costs. Heat that collects near the roof can drive up heating costs at floor level.
+          </p>
+          <p className="mt-4 max-w-2xl text-lg leading-8 text-white/90">
+            Measure where those costs show up, then decide where high-volume, low-speed (HVLS) fans, targeted industrial fans, or changes to HVAC and humidity control could pay off.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Link href="/industrial-airflow/" className="bg-white px-5 py-3 text-center text-sm font-semibold text-navy">
-              Read the industrial airflow guide
+              Build the airflow business case
             </Link>
             <Link href="/hvls-fans/compare/" className="border border-white/50 px-5 py-3 text-center text-sm text-white">
-              Compare HVLS fans
+              Compare industrial HVLS fans
             </Link>
           </div>
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-6xl gap-4 px-5 py-12 md:grid-cols-2 md:px-8">
+      <section className="mx-auto max-w-6xl px-5 py-12 md:px-8">
+        <h2 className="font-serif text-3xl text-navy">Where airflow can affect the P&L</h2>
+        <div className="mt-6 grid gap-4 md:grid-cols-2">
         {cards.map((card) => (
-          <Link key={card.href} href={card.href} className="border border-line bg-white p-6 hover:border-navy">
+          <Link key={card.title} href={card.href} className="border border-line bg-white p-6 hover:border-navy">
             <h2 className="font-serif text-2xl text-navy">{card.title}</h2>
             <p className="mt-2 leading-7 text-ink-soft">{card.body}</p>
           </Link>
         ))}
+        </div>
       </section>
 
       <section className="border-y border-line bg-white">
@@ -115,12 +134,12 @@ export default function HomePage() {
       </section>
 
       <section className="mx-auto max-w-3xl px-5 py-14 md:px-8">
-        <h2 className="font-serif text-3xl text-navy">Ask an airflow question</h2>
+        <h2 className="font-serif text-3xl text-navy">Assess your facility</h2>
         <p className="mt-3 leading-7 text-ink-soft">
-          Bring the zone, the season, and the outcome you need to measure. The reply will point you to the evidence and the gaps, not to a single winning fan.
+          Bring the zone, the season, and the cost you can already see. The reply will point you to the evidence and the gaps, not to a single winning fan.
         </p>
         <Link href="/contact/" className="mt-6 inline-block bg-navy px-5 py-3 text-sm text-white hover:bg-emerald-deep">
-          Ask an airflow question
+          Assess your facility
         </Link>
       </section>
     </>

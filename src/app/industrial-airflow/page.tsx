@@ -3,9 +3,9 @@ import { Answer, Ask, Crumb, Qa, Related, SourceLink, Sources } from "@/componen
 import { articleJsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Why Industrial Airflow Matters",
+  title: "How to Build a Business Case for Industrial Airflow",
   description:
-    "How moving air in a warehouse, plant, or distribution center changes comfort, heat distribution, energy, and inventory conditions.",
+    "Start with the cost you can see, link it to a dollar measure, and test one airflow change in a representative zone.",
   path: "/industrial-airflow/",
 });
 
@@ -18,7 +18,7 @@ const rows = [
 
 export default function IndustrialAirflowPage() {
   const jsonLd = articleJsonLd({
-    title: "Why Industrial Airflow Matters",
+    title: "How to Build a Business Case for Industrial Airflow",
     description: metadata.description as string,
     path: "/industrial-airflow/",
   });
@@ -27,9 +27,9 @@ export default function IndustrialAirflowPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Crumb current="Industrial airflow" />
       <header>
-        <h1 className="font-serif text-4xl text-navy md:text-5xl">Why industrial airflow matters</h1>
+        <h1 className="font-serif text-4xl text-navy md:text-5xl">How to build a business case for industrial airflow</h1>
         <Answer>
-          In a warehouse, plant, or distribution center, moving air changes what people experience at the workstation and how heat is distributed through the building. Start by defining the outcome: relieve heat in an occupied zone, make winter temperatures more even, reduce cooling demand, or control the conditions that damage inventory.
+          Start with the cost you can see. Are hot shifts missing shipment targets? Is the roof zone warm while employees at floor level still need heat? Link the problem to a dollar measure and test one change in a representative zone. Value additional sales at incremental contribution margin. Value delivering the same volume with less overtime at avoided overtime cost. Count each benefit once.
         </Answer>
       </header>
       <p className="leading-7 text-ink-soft">
@@ -69,11 +69,19 @@ export default function IndustrialAirflowPage() {
           <li>Name the outcome: heat, winter evenness, cooling demand, or inventory conditions.</li>
           <li>Record temperature, humidity, and airspeed in the occupied zone, not only at the thermostat.</li>
           <li>Separate circulation from ventilation and from air conditioning.</li>
+          <li>Quality and rework, on-time shipping, and expedite costs.</li>
+          <li>Attendance and temporary staffing costs.</li>
+          <li>Heat incidents, tracked as a worker-protection outcome.</li>
         </ul>
       </section>
+      <Qa q="How do I calculate industrial fan ROI?">
+        <p>
+          Start with the cost you can see, link it to a dollar measure, and test one change in a representative zone. Value additional sales at incremental contribution margin. Value delivering the same volume with less overtime at the overtime cost you avoid. Subtract fan electricity, and count each benefit once.
+        </p>
+      </Qa>
       <Sources>
         <SourceLink href="https://www.osha.gov/emergency-preparedness/guides/heat-stress">OSHA heat stress guide</SourceLink>
-        <SourceLink href="https://www.cdc.gov/niosh/topics/heatstress/">NIOSH workplace heat recommendations</SourceLink>
+        <SourceLink href="https://www.cdc.gov/niosh/heat-stress/recommendations/index.html">NIOSH heat recommendations</SourceLink>
       </Sources>
       <div className="flex flex-col gap-3 sm:flex-row">
         <Ask label="Assess your facility" />

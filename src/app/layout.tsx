@@ -11,11 +11,11 @@ const serif = Fraunces({ subsets: ["latin"], variable: "--font-fraunces" });
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Industrial Airflow and HVLS Fan Research",
+    default: "Warehouse Airflow and HVLS Fan ROI | The Airflow Imperative™",
     template: "%s",
   },
   description:
-    "A practical guide to airflow in warehouses, manufacturing plants and distribution centers.",
+    "Measure how warehouse airflow affects throughput, inventory loss, labor costs, and energy use. Build the business case for industrial HVLS fans.",
   robots: staging ? { index: false, follow: false } : { index: true, follow: true },
 };
 

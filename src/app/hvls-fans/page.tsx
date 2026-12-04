@@ -1,10 +1,11 @@
+import Link from "next/link";
 import { Answer, Ask, Crumb, Qa, Related, SourceLink, Sources } from "@/components/article";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "What Is an HVLS Fan?",
+  title: "When Should a Warehouse Use Industrial HVLS Fans?",
   description:
-    "What a high-volume, low-speed fan does in a large building, and how to compare installed cost instead of the unit price alone.",
+    "HVLS fans push a column of air to the floor and spread it across open areas. Racks and enclosed stations change whether that air reaches the work.",
   path: "/hvls-fans/",
 });
 
@@ -13,14 +14,24 @@ export default function HvlsPage() {
     <article className="mx-auto max-w-3xl space-y-10 px-5 py-12 md:px-8">
       <Crumb current="HVLS fans" />
       <header>
-        <h1 className="font-serif text-4xl text-navy md:text-5xl">What is an HVLS fan?</h1>
+        <h1 className="font-serif text-4xl text-navy md:text-5xl">When should a warehouse use industrial HVLS fans?</h1>
         <Answer>
-          An HVLS fan is a large-diameter air circulator used to move air through large spaces at relatively low rotational speeds. Use it where the measured airflow pattern fits the task, such as improving comfort across an occupied zone or mixing warmer ceiling air in winter.
+          HVLS fans move air across broad areas. Racks, mezzanines, and enclosed stations can change coverage. Use them for cooling in large open areas. An HVLS fan pushes a column of air to the floor. When that air hits the floor, it spreads horizontally and can move fast enough to cool people working in the space. Compare the airspeed delivered at workstations, installation constraints, power, controls, and maintenance.
         </Answer>
       </header>
       <p className="leading-7 text-ink-soft">
         Evaluate localized fans, ventilation, and HVAC alongside HVLS for zone-specific loads and air-quality requirements. Diameter, mounting height, obstacles, and minimum speed change what people feel at the floor.
       </p>
+      <p>
+        <Link href="/hvls-fans/compare/" className="text-copper underline underline-offset-4">
+          Compare 24-foot industrial HVLS fans
+        </Link>
+      </p>
+      <Qa q="How do I size an HVLS fan for a warehouse with high racks?">
+        <p>
+          Size it from the airspeed that reaches the workstations, not from open floor area alone. Racks, mezzanines, and enclosed stations change how far the air travels. Compare that airspeed with installation constraints, power, controls, and maintenance before you choose a diameter.
+        </p>
+      </Qa>
       <Qa q="How much do industrial ceiling fans cost?">
         <p>
           Compare installed quotes for the same outcome. Include the fan and controls, mounting, wiring, lift access, commissioning, maintenance, and expected service costs. The cheapest unit can cost more to install or maintain. Ask the vendor to show how the proposed configuration meets your airspeed or destratification goal.
@@ -36,6 +47,8 @@ export default function HvlsPage() {
         <SourceLink href="https://macroairfans.com/support/warranty/">MacroAir warranty</SourceLink>
         <SourceLink href="https://www.amca.org/certified-listed/products.html?c=3418">4Front AMCA listings</SourceLink>
         <SourceLink href="https://www.amca.org/">ANSI/AMCA 230-23, AMCA</SourceLink>
+        <SourceLink href="https://cbe.berkeley.edu/research/guidebook-on-fans-for-cooling-people/">UC Berkeley CBE guidebook on fans</SourceLink>
+        <SourceLink href="https://handbook.ashrae.org/Handbooks/A19/IP/A19_Ch59/a19_ch59_ip.aspx">ASHRAE warehouse airflow and destratification</SourceLink>
       </Sources>
       <Ask label="Compare models" />
       <Related

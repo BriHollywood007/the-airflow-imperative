@@ -3,9 +3,9 @@ import { Answer, Ask, Crumb, Qa, Related, SourceLink, Sources } from "@/componen
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Can Ceiling Fans Cut HVAC Energy Use?",
+  title: "Can HVLS Fans Lower Warehouse Energy Costs?",
   description:
-    "When fans and air conditioning can be measured together, what a warehouse heating test reported, and how to estimate net savings without borrowing another building’s result.",
+    "Compare weather-normalized HVAC use before and after the change, then subtract fan electricity at your actual utility rates.",
   path: "/energy/",
 });
 
@@ -14,9 +14,9 @@ export default function EnergyPage() {
     <article className="mx-auto max-w-3xl space-y-10 px-5 py-12 md:px-8">
       <Crumb current="Energy" />
       <header>
-        <h1 className="font-serif text-4xl text-navy md:text-5xl">Can ceiling fans cut HVAC energy use?</h1>
+        <h1 className="font-serif text-4xl text-navy md:text-5xl">Can HVLS fans lower warehouse energy costs?</h1>
         <Answer>
-          Fans and air conditioning can work together when measured air movement keeps people comfortable at a higher cooling setpoint and the building still meets humidity, process, and product requirements. In a space without refrigeration, the measurable benefit may be comfort and work conditions. Cooling-compressor savings require cooling equipment that was operating in the baseline.
+          Compare weather-normalized HVAC use before and after the change. In conditioned facilities, test whether a higher summer cooling setpoint can maintain required work and storage conditions. In winter, test how much energy you save by mixing and circulating hot air to destratify the space. Subtract fan electricity and use actual utility rates to estimate net savings.
         </Answer>
       </header>
       <Qa q="Can fans let you raise the thermostat?">
@@ -65,7 +65,7 @@ export default function EnergyPage() {
         </p>
       </Qa>
       <Sources>
-        <SourceLink href="https://cbe.berkeley.edu/">CBE ceiling fan research</SourceLink>
+        <SourceLink href="https://cbe.berkeley.edu/research/guidebook-on-fans-for-cooling-people/">UC Berkeley CBE guidebook on fans</SourceLink>
         <SourceLink href="https://www.energy.ca.gov/">California Energy Commission</SourceLink>
         <SourceLink href="https://www.sciencedirect.com/">Singapore office study, ScienceDirect</SourceLink>
         <SourceLink href="https://www.tjx.com/">TJX corporate responsibility reporting</SourceLink>

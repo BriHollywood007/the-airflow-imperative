@@ -4,9 +4,9 @@ import { studies } from "@/content/studies";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Should You Reverse an HVLS Fan in Winter?",
+  title: "How Warehouse Destratification Can Reduce Heating Costs",
   description:
-    "How winter airflow differs in a small room and a wide high bay, and what field studies measured when fans moved heat down.",
+    "Test manufacturer-approved fan speeds and directions, then measure roof and floor temperatures, workstation airspeed, heating use, and fan electricity.",
   path: "/winter-destratification/",
 });
 
@@ -37,9 +37,9 @@ export default function WinterPage() {
     <article className="mx-auto max-w-3xl space-y-10 px-5 py-12 md:px-8">
       <Crumb current="Winter destratification" />
       <header>
-        <h1 className="font-serif text-4xl text-navy md:text-5xl">Should you reverse an HVLS fan in winter?</h1>
+        <h1 className="font-serif text-4xl text-navy md:text-5xl">How warehouse destratification can reduce heating costs</h1>
         <Answer>
-          Test the manufacturer-approved direction and speed that reduces the ceiling-to-floor temperature gap while keeping occupied-zone airspeed comfortable. Measure the result before claiming that warm air reaches the occupied zone, or that reverse fails.
+          Warm air can collect near the roof while the occupied zone still calls for heat. That is inefficient for the heater and the building: heat stays trapped at the ceiling and can leave through the roof. Test manufacturer-approved fan speeds and directions. Measure roof and floor temperatures, airspeed at workstations, heating use, and fan electricity.
         </Answer>
       </header>
       <p className="leading-7 text-ink-soft">
@@ -85,7 +85,7 @@ export default function WinterPage() {
         </p>
       </section>
       <Sources>
-        <SourceLink href="https://cbe.berkeley.edu/">CBE design guide, destratification</SourceLink>
+        <SourceLink href="https://handbook.ashrae.org/Handbooks/A19/IP/A19_Ch59/a19_ch59_ip.aspx">ASHRAE warehouse airflow and destratification</SourceLink>
         {winterStudies.map((study) => (
           <SourceLink key={study.id} href={study.href}>
             {study.name}

@@ -2,9 +2,9 @@ import { Answer, Ask, Crumb, Qa, Related, SourceLink, Sources } from "@/componen
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Warehouse Condensation and Inventory Protection",
+  title: "How Warehouse Condensation Damages Inventory",
   description:
-    "How air movement relates to stagnant zones and moisture, and what to measure before claiming that a fan protected inventory.",
+    "Compare surface temperature with dew point, map the damage, and treat air circulation as one control among the moisture sources you still have to address.",
   path: "/inventory-moisture/",
 });
 
@@ -13,9 +13,9 @@ export default function InventoryPage() {
     <article className="mx-auto max-w-3xl space-y-10 px-5 py-12 md:px-8">
       <Crumb current="Inventory and moisture" />
       <header>
-        <h1 className="font-serif text-4xl text-navy md:text-5xl">Warehouse condensation and inventory protection</h1>
+        <h1 className="font-serif text-4xl text-navy md:text-5xl">How warehouse condensation damages inventory</h1>
         <Answer>
-          Managing air movement can help reduce stagnant zones, even out conditions, and support drying when the surrounding air can take up moisture. Condensation can still form when humid air meets a surface below its dew point.
+          Condensation forms when humid air touches a surface colder than its dew point. Compare surface temperature and dew point at docks, racks, and cold surfaces, then map actual damage and write-offs. Air circulation can support drying in suitable conditions and warming of concrete slabs and product surfaces. Address moisture entering the building and maintain all product-specific temperature, humidity, and cold-chain controls.
         </Answer>
       </header>
       <Qa q="Can airflow help protect inventory?">
@@ -34,6 +34,11 @@ export default function InventoryPage() {
           <li>Write-offs and packaging damage, classified with Finance.</li>
         </ul>
       </section>
+      <Qa q="Does air circulation help with warehouse condensation?">
+        <p>
+          It can, when it helps dry suitable surfaces or warm slabs and product that would otherwise stay colder than the dew point. Condensation still forms when humid air meets a colder surface, so measure both temperatures and keep addressing moisture that enters the building.
+        </p>
+      </Qa>
       <Sources>
         <SourceLink href="https://www.epa.gov/indoor-air-quality-iaq">EPA moisture-control guidance</SourceLink>
       </Sources>
