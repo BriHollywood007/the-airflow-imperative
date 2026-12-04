@@ -15,6 +15,7 @@ export function SiteFooter() {
             </span>
           </Link>
           <p className="mt-3 max-w-[14rem] text-sm leading-6 text-ink-soft">the authority in industrial airflow</p>
+          <p className="mt-4 text-sm leading-6 text-ink-soft">Copyright © 2027 Maximilian Growth Advisors, LLC</p>
         </div>
         <div>
           <nav className="flex flex-wrap gap-x-5 gap-y-2 text-sm" aria-label="Footer">

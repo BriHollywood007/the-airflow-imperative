@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BrandName } from "@/components/brand-name";
 import { fans } from "@/content/fans";
 import { pageMetadata } from "@/lib/seo";
 
@@ -21,7 +22,9 @@ export default function HomePage() {
     <>
       <section className="bg-navy text-white">
         <div className="mx-auto max-w-6xl px-5 py-12 md:px-8 md:py-16">
-          <h1 className="max-w-3xl font-serif text-4xl leading-tight md:text-6xl">The Airflow Imperative</h1>
+          <h1 className="max-w-3xl font-serif text-4xl leading-tight md:text-6xl">
+            <BrandName />
+          </h1>
           <p className="mt-5 max-w-2xl text-lg leading-8 text-white/90">
             A practical guide to airflow in warehouses, manufacturing plants and distribution centers. Understand how moving air affects people, energy and inventory. Then compare the options using measured evidence.
           </p>
@@ -99,7 +102,9 @@ export default function HomePage() {
             {fans.map((fan) => (
               <li key={fan.model} className="bg-white p-4">
                 <p className="font-semibold text-navy">{fan.model}</p>
-                <p className="mt-1 text-sm leading-6 text-ink-soft">{fan.airflow}</p>
+                <p className="mt-1 text-sm leading-6 text-ink-soft">
+                  {fan.cfmLabel} CFM · {fan.energy}
+                </p>
               </li>
             ))}
           </ul>
@@ -114,7 +119,7 @@ export default function HomePage() {
         <p className="mt-3 leading-7 text-ink-soft">
           Bring the zone, the season, and the outcome you need to measure. The reply will point you to the evidence and the gaps, not to a single winning fan.
         </p>
-        <Link href="/contact/" className="mt-6 inline-block bg-navy px-5 py-3 text-sm text-white">
+        <Link href="/contact/" className="mt-6 inline-block bg-navy px-5 py-3 text-sm text-white hover:bg-emerald-deep">
           Ask an airflow question
         </Link>
       </section>

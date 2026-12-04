@@ -34,31 +34,49 @@ export default function ComparePage() {
         <a href="#selection" className="text-copper underline underline-offset-4">
           How this comparison was built
         </a>
-        . The table is alphabetical. Filters by size and published enclosure type will be added when more models are verified to the same standard. Quote confirmation needed is marked on every row that does not have a confirmed enclosure for the installed assembly.
+        . Rows run from the highest published CFM to the lowest. Filters by size and published enclosure type will be added when more models are verified to the same standard. Quote confirmation needed is marked where the installed enclosure has not been confirmed.
       </p>
 
-      <div className="hidden overflow-x-auto md:block">
-        <table className="w-full border-collapse text-left text-sm">
-          <caption className="mb-3 text-left font-serif text-2xl text-navy">Published catalog points and warranty terms</caption>
+      <div className="overflow-x-auto border border-line">
+        <table className="w-full min-w-[64rem] border-collapse text-left text-sm">
+          <caption className="border-b border-line bg-paper-deep px-4 py-3 text-left font-serif text-2xl text-navy">
+            24-foot fans, highest published CFM first
+          </caption>
           <thead>
-            <tr className="border-b border-navy">
-              <th className="py-2 pr-4">24-foot model</th>
-              <th className="py-2 pr-4">Published airflow and input power</th>
-              <th className="py-2">Electrical warranty and ingress protection</th>
+            <tr className="bg-navy text-left text-white">
+              <th scope="col" className="px-4 py-3 font-semibold">
+                Model
+              </th>
+              <th scope="col" className="px-4 py-3 font-semibold">
+                CFM
+              </th>
+              <th scope="col" className="px-4 py-3 font-semibold">
+                Energy Usage
+              </th>
+              <th scope="col" className="px-4 py-3 font-semibold">
+                Electrical Warranty
+              </th>
             </tr>
           </thead>
           <tbody>
-            {fans.map((fan) => (
-              <tr key={fan.model} className="border-b border-line align-top">
-                <th className="py-4 pr-4 font-semibold text-navy">{fan.model}</th>
-                <td className="py-4 pr-4 leading-6 text-ink-soft">
-                  {fan.airflow}
+            {fans.map((fan, index) => (
+              <tr key={fan.model} className={`border-t border-line align-top ${index % 2 ? "bg-paper" : "bg-white"}`}>
+                <th scope="row" className="w-56 px-4 py-4 font-semibold text-navy">
+                  {fan.model}
+                </th>
+                <td className="px-4 py-4 leading-6 text-ink-soft">
+                  <p className="text-base font-semibold text-ink">{fan.cfmLabel}</p>
+                  {fan.cfmNote ? <p className="mt-1">{fan.cfmNote}</p> : null}
                   <a href={fan.airflowHref} className="mt-2 block text-copper underline underline-offset-4">
                     {fan.airflowSource}
                   </a>
                 </td>
-                <td className="py-4 leading-6 text-ink-soft">
-                  {fan.warranty}
+                <td className="px-4 py-4 leading-6 text-ink-soft">
+                  <p className="text-base font-semibold text-ink">{fan.energy}</p>
+                  <p className="mt-1">{fan.energyNote}</p>
+                </td>
+                <td className="px-4 py-4 leading-6 text-ink-soft">
+                  {fan.electricalWarranty}
                   <a href={fan.warrantyHref} className="mt-2 block text-copper underline underline-offset-4">
                     {fan.warrantySource}
                   </a>
@@ -68,25 +86,6 @@ export default function ComparePage() {
             ))}
           </tbody>
         </table>
-      </div>
-
-      <div className="space-y-4 md:hidden">
-        {fans.map((fan) => (
-          <article key={fan.model} className="border border-line bg-white p-4">
-            <h2 className="font-serif text-xl text-navy">{fan.model}</h2>
-            <h3 className="mt-3 text-sm font-semibold text-ink">Published airflow and input power</h3>
-            <p className="mt-1 text-sm leading-6 text-ink-soft">{fan.airflow}</p>
-            <a href={fan.airflowHref} className="mt-1 inline-block text-sm text-copper underline underline-offset-4">
-              {fan.airflowSource}
-            </a>
-            <h3 className="mt-3 text-sm font-semibold text-ink">Electrical warranty and ingress protection</h3>
-            <p className="mt-1 text-sm leading-6 text-ink-soft">{fan.warranty}</p>
-            <a href={fan.warrantyHref} className="mt-1 inline-block text-sm text-copper underline underline-offset-4">
-              {fan.warrantySource}
-            </a>
-            <p className="mt-2 text-sm font-semibold text-navy">{fan.confirm}</p>
-          </article>
-        ))}
       </div>
 
       <section id="selection" className="max-w-3xl scroll-mt-24">

@@ -2,16 +2,17 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { BrandName } from "@/components/brand-name";
 import { nav } from "@/content/site";
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-20 border-b border-line bg-white/95 backdrop-blur">
+    <header className="sticky top-0 z-20 border-b border-gold/40 bg-ivory/95 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3 md:px-8">
-        <Link href="/" className="font-serif text-lg leading-tight text-navy">
-          The Airflow Imperative
+        <Link href="/" className="font-serif text-lg leading-tight text-emerald-deep">
+          <BrandName />
         </Link>
         <button
           type="button"
@@ -27,7 +28,7 @@ export function SiteHeader() {
               {item.label}
             </Link>
           ))}
-          <Link href="/contact/" className="bg-navy px-3 py-2 text-sm text-white hover:bg-ink">
+          <Link href="/contact/" className="bg-navy px-3 py-2 text-sm text-white hover:bg-emerald-deep">
             Contact
           </Link>
         </nav>

@@ -19,7 +19,7 @@ export function pageMetadata({
       title,
       description,
       url: path,
-      siteName: "The Airflow Imperative",
+      siteName: "The Airflow Imperative™",
       type: "article",
       locale: "en_US",
     },
@@ -43,7 +43,7 @@ export function articleJsonLd({
     mainEntityOfPage: new URL(path, siteUrl).toString(),
     publisher: {
       "@type": "Organization",
-      name: "The Airflow Imperative",
+      name: "The Airflow Imperative™",
     },
   };
 }

@@ -16,7 +16,7 @@ export function ContactForm() {
 
   return (
     <form action={`https://formsubmit.co/${inbox}`} method="POST" className="grid gap-5">
-      <input type="hidden" name="_subject" value="Airflow question for The Airflow Imperative" />
+      <input type="hidden" name="_subject" value="Airflow question for The Airflow Imperative™" />
       <input type="hidden" name="_template" value="table" />
       <input type="hidden" name="_captcha" value="false" />
       <input type="hidden" name="_next" value={`${siteUrl}/contact/?sent=1`} />
@@ -46,7 +46,7 @@ export function ContactForm() {
         </label>
         <textarea id="question" name="question" required rows={5} className="mt-2 w-full border border-line bg-white px-3 py-3 text-ink" />
       </div>
-      <button type="submit" className="w-fit bg-navy px-5 py-3 text-sm text-white hover:bg-ink">
+      <button type="submit" className="w-fit bg-navy px-5 py-3 text-sm text-white hover:bg-emerald-deep">
         Ask an airflow question
       </button>
       <p className="text-sm leading-6 text-ink-soft">

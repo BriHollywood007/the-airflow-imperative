@@ -6,7 +6,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Industrial Airflow Research Library",
   description:
-    "Peer-reviewed studies, government guidance, manufacturer data, and vendor case studies used on The Airflow Imperative, with limitations labeled.",
+    "Peer-reviewed studies, government guidance, manufacturer data, and vendor case studies used on The Airflow Imperative™, with limitations labeled.",
   path: "/research/",
 });
 

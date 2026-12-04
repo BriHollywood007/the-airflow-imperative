@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
-import { Source_Sans_3, Source_Serif_4 } from "next/font/google";
+import { Fraunces, Source_Sans_3 } from "next/font/google";
 import { SiteFooter } from "@/components/footer";
 import { SiteHeader } from "@/components/header";
 import { siteUrl, staging } from "@/content/site";
 import "./globals.css";
 
 const sans = Source_Sans_3({ subsets: ["latin"], variable: "--font-source" });
-const serif = Source_Serif_4({ subsets: ["latin"], variable: "--font-serif" });
+const serif = Fraunces({ subsets: ["latin"], variable: "--font-fraunces" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

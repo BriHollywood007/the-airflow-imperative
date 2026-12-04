@@ -1,10 +1,11 @@
 import Link from "next/link";
+import { BrandName } from "@/components/brand-name";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
   title: "About This Publication",
   description:
-    "Editorial standards for The Airflow Imperative, and the relationship to Maximilian Growth Advisors.",
+    "Editorial standards for The Airflow Imperative™, and the relationship to Maximilian Growth Advisors.",
   path: "/about/",
 });
 
@@ -13,7 +14,7 @@ export default function AboutPage() {
     <article className="mx-auto max-w-3xl space-y-8 px-5 py-12 md:px-8">
       <h1 className="font-serif text-4xl text-navy md:text-5xl">About this publication</h1>
       <p className="text-lg leading-8 text-ink">
-        The Airflow Imperative is a research-led guide to airflow in warehouses, manufacturing plants, and distribution centers. It is written so a plant, distribution, or finance leader can see what has been measured, and what still has to be measured in their own building.
+        <BrandName /> is a research-led guide to airflow in warehouses, manufacturing plants, and distribution centers. It is written so a plant, distribution, or finance leader can see what has been measured, and what still has to be measured in their own building.
       </p>
       <section>
         <h2 className="font-serif text-2xl text-navy">How the narrative began</h2>

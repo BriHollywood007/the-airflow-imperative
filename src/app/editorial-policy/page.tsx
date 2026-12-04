@@ -3,7 +3,7 @@ import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
   title: "Editorial Policy",
-  description: "How The Airflow Imperative labels evidence, records limitations, and handles corrections.",
+  description: "How The Airflow Imperative™ labels evidence, records limitations, and handles corrections.",
   path: "/editorial-policy/",
 });
 

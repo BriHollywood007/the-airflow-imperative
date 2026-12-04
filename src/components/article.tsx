@@ -58,7 +58,7 @@ export function Related({ links }: { links: { href: string; label: string }[] })
 
 export function Ask({ label = "Ask an airflow question" }: { label?: string }) {
   return (
-    <Link href="/contact/" className="inline-block bg-navy px-5 py-3 text-sm text-white hover:bg-ink">
+    <Link href="/contact/" className="inline-block bg-navy px-5 py-3 text-sm text-white hover:bg-emerald-deep">
       {label}
     </Link>
   );

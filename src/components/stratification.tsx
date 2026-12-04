@@ -7,15 +7,15 @@ export function NoFanDiagram() {
         <desc id="nofan-desc">
           A simple warehouse section. The ceiling zone is labeled 80 degrees Fahrenheit and the occupied zone is labeled 59 degrees Fahrenheit. Both labels are illustrative, not a measurement from a specific building.
         </desc>
-        <rect x="40" y="70" width="560" height="220" fill="#f4efe6" stroke="#1e3a5f" strokeWidth="3" />
-        <rect x="40" y="70" width="560" height="90" fill="#f3c7a6" opacity="0.85" />
-        <text x="320" y="118" textAnchor="middle" fill="#1e3a5f" fontSize="22" fontFamily="Georgia, serif">
+        <rect x="40" y="70" width="560" height="220" fill="#f6f1e6" stroke="#1a6b54" strokeWidth="3" />
+        <rect x="40" y="70" width="560" height="90" fill="#d4b36a" opacity="0.55" />
+        <text x="320" y="118" textAnchor="middle" fill="#124e3e" fontSize="22" fontFamily="Georgia, serif">
           80°F near the ceiling
         </text>
-        <text x="320" y="250" textAnchor="middle" fill="#1e3a5f" fontSize="22" fontFamily="Georgia, serif">
+        <text x="320" y="250" textAnchor="middle" fill="#124e3e" fontSize="22" fontFamily="Georgia, serif">
           59°F near the floor
         </text>
-        <text x="320" y="330" textAnchor="middle" fill="#1e3a5f" fontSize="16">
+        <text x="320" y="330" textAnchor="middle" fill="#124e3e" fontSize="16">
           Occupied zone
         </text>
       </svg>

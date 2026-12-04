@@ -1,33 +1,36 @@
 @import "tailwindcss";
 
-:root {
-  --paper: #f6f4ef;
-  --paper-deep: #ebe7df;
-  --ink: #1c2b3a;
-  --ink-soft: #3d4d5c;
-  --navy: #1e3a5f;
-  --copper: #9a3412;
-  --line: #d7d1c6;
-  --white: #fffcf7;
+@theme inline {
+  --color-paper: #f6f1e6;
+  --color-paper-deep: #ebe3d2;
+  --color-ivory: #f6f1e6;
+  --color-ink: #1a2420;
+  --color-ink-soft: #3c4e46;
+  --color-navy: #1a6b54;
+  --color-emerald: #1a6b54;
+  --color-emerald-deep: #124e3e;
+  --color-copper: #7a5b24;
+  --color-gold: #d4b36a;
+  --color-gold-ink: #7a5b24;
+  --color-line: #d9d0bf;
+  --color-white: #fffcf8;
+  --font-sans: var(--font-source), "Source Sans 3", "Segoe UI", sans-serif;
+  --font-serif: var(--font-fraunces), Fraunces, Georgia, serif;
 }
 
-@theme inline {
-  --color-paper: var(--paper);
-  --color-paper-deep: var(--paper-deep);
-  --color-ink: var(--ink);
-  --color-ink-soft: var(--ink-soft);
-  --color-navy: var(--navy);
-  --color-copper: var(--copper);
-  --color-line: var(--line);
-  --color-white: var(--white);
-  --font-sans: var(--font-source);
-  --font-serif: var(--font-serif);
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--paper);
-  color: var(--ink);
-  font-family: var(--font-source), "Segoe UI", sans-serif;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: #d4b36a;
+  color: #1a2420;
 }
 
 a:focus-visible,
@@ -36,6 +39,6 @@ summary:focus-visible,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible {
-  outline: 2px solid var(--copper);
-  outline-offset: 2px;
+  outline: 2px solid var(--color-gold-ink);
+  outline-offset: 3px;
 }
